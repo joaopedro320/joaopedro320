@@ -234,7 +234,7 @@
 <rect class="c" x="507.2" y="66.9" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:0.954s"><title>2026-07-13: 4</title></rect>
 <rect class="c" x="507.2" y="81.9" width="11.95" height="11.95" rx="2.6" fill="#26a641" style="animation-delay:0.976s"><title>2026-07-14: 14</title></rect>
 <rect class="c" x="507.2" y="96.8" width="11.95" height="11.95" rx="2.6" fill="#26a641" style="animation-delay:0.998s"><title>2026-07-15: 15</title></rect>
-<rect class="c" x="507.2" y="111.8" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.020s"><title>2026-07-16: 4</title></rect>
+<rect class="c" x="507.2" y="111.8" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.020s"><title>2026-07-16: 3</title></rect>
 <rect class="c" x="507.2" y="126.7" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.042s"><title>2026-07-17: 1</title></rect>
 <rect class="c" x="507.2" y="141.7" width="11.95" height="11.95" rx="2.6" fill="#161b22" style="animation-delay:1.064s"><title>2026-07-18: 0</title></rect>
 <rect class="c" x="522.2" y="52.0" width="11.95" height="11.95" rx="2.6" fill="#161b22" style="animation-delay:0.954s"><title>2026-07-19: 0</title></rect>
@@ -381,8 +381,9 @@
 <rect class="c" x="806.1" y="111.8" width="11.95" height="11.95" rx="2.6" fill="#69f0a0" style="animation-delay:1.460s"><title>2026-12-03: 19</title></rect>
 <rect class="c" x="806.1" y="126.7" width="11.95" height="11.95" rx="2.6" fill="#006d32" style="animation-delay:1.482s"><title>2026-12-04: 6</title></rect>
 <rect class="c" x="806.1" y="141.7" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.504s"><title>2026-12-05: 1</title></rect>
-<rect class="c" x="821.1" y="52.0" width="11.95" height="11.95" rx="2.6" fill="#161b22" style="animation-delay:1.394s"><title>2026-12-06: 0</title></rect>
-<text x="44" y="182.6" font-size="12" fill="#c9d1d9">782 contribuições no último ano  ·  sequência atual 48d  ·  maior sequência 48d  ·  melhor dia 51</text>
+<rect class="c" x="821.1" y="52.0" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.394s"><title>2026-12-06: 2</title></rect>
+<rect class="c" x="821.1" y="66.9" width="11.95" height="11.95" rx="2.6" fill="#0e4429" style="animation-delay:1.416s"><title>2026-12-07: 3</title></rect>
+<text x="44" y="182.6" font-size="12" fill="#c9d1d9">786 contribuições no último ano  ·  sequência atual 50d  ·  maior sequência 50d  ·  melhor dia 51</text>
 <text x="700" y="202.6" font-size="10" fill="#8b949e" text-anchor="end">menos</text>
 <rect x="706" y="193.6" width="11" height="11" rx="2.4" fill="#161b22"/>
 <rect x="721" y="193.6" width="11" height="11" rx="2.4" fill="#0e4429"/>
@@ -391,5 +392,5 @@
 <rect x="766" y="193.6" width="11" height="11" rx="2.4" fill="#39d353"/>
 <rect x="781" y="193.6" width="11" height="11" rx="2.4" fill="#69f0a0"/>
 <text x="800" y="202.6" font-size="10" fill="#8b949e">mais</text>
-<text x="44" y="202.6" font-size="10" fill="#8b949e">atualizado em 2026-12-06</text>
+<text x="44" y="202.6" font-size="10" fill="#8b949e">atualizado em 2026-12-07</text>
 </svg>
