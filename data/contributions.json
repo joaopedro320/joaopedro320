@@ -1,9 +1,9 @@
 {
  "user": "joaopedro320",
- "updated": "2026-12-27",
- "total": 851,
- "current_streak": 69,
- "longest_streak": 69,
+ "updated": "2026-12-28",
+ "total": 852,
+ "current_streak": 70,
+ "longest_streak": 70,
  "best_day": {
   "date": "2026-11-03",
   "count": 51,
@@ -22,7 +22,7 @@
   "2026-09": 47,
   "2026-10": 140,
   "2026-11": 211,
-  "2026-12": 120
+  "2026-12": 121
  },
  "days": [
   {
@@ -1847,6 +1847,11 @@
   },
   {
    "date": "2026-12-27",
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-12-28",
    "count": 0,
    "level": 0
   }
